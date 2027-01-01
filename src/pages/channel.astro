@@ -1,0 +1,131 @@
+---
+// Migrated from channel.html. Texts, links and images live in content/data/channel.json.
+import data from '../../content/data/channel.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/channel.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"channel"},"styles":["https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700;800;900&family=Red+Hat+Text:wght@400;500;600;700&family=Red+Hat+Mono:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='ad.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#0B1220':'#FFFFFF');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="section-tight" aria-label="Channel">
+    <div class="grid-lines" aria-hidden="true"><div class="container"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+    <div class="container relative">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><span aria-hidden="true">/</span><a {...cms.field('link2', 'link')}><span data-cms-text>{cms.text('link2.text')}</span></a><span aria-hidden="true">/</span><span aria-current="page" id="crumb-name">Channel</span></nav>
+
+      <div id="ch-found" class="mt-6" hidden>
+        <div class="grid grid-cols-12 items-end gap-x-6 gap-y-8">
+          <div class="col-span-12 lg:col-span-7">
+            <div class="flex flex-wrap items-center gap-2" id="ch-chips"></div>
+            <h1 class="h-hero mt-5 !text-[clamp(2.4rem,1.4rem+4vw,5rem)]" id="ch-name">Channel</h1>
+            <p class="lede mt-5" id="ch-pitch"></p>
+            <div class="mt-8 flex flex-wrap gap-3 no-print" id="ch-actions"></div>
+          </div>
+          <figure class="photo col-span-12 aspect-[4/3] lg:col-span-5" id="ch-photo"></figure>
+        </div>
+      </div>
+
+      <div id="ch-missing" class="empty mt-10" hidden>
+        <span class="empty-ico"><i data-lucide="file-question" class="h-7 w-7" aria-hidden="true"></i></span>
+        <h1 {...cms.field('text1', 'text', { class: "h-section mt-5" })}>{cms.text('text1')}</h1>
+        <p {...cms.field('text2', 'text', { class: "lede mt-4" })}>{cms.text('text2')}</p>
+        <div class="mt-8 flex flex-wrap gap-3"><a {...cms.field('link3', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link3.text')}</span></a><a {...cms.field('link4', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link4.text')}</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="ch-body" hidden>
+    <section class="section-tight section--alt" aria-labelledby="bench-title">
+      <div class="container">
+        <header class="sec-head">
+          <p {...cms.field('text3', 'text', { class: "sec-num" })}>{cms.text('text3')}</p>
+          <h2 id="bench-title" {...cms.field('text4', 'text', { class: "sec-title h-section" })}>{cms.text('text4')}</h2>
+          <p {...cms.field('text5', 'text', { class: "sec-note" })}>{cms.text('text5')}</p>
+        </header>
+        <div class="grid grid-cols-12 gap-x-6 gap-y-8">
+          <div class="col-span-12 lg:col-span-7">
+            <div class="table-wrap"><table class="dtable dtable--compact" id="bench-table"><caption class="sr-only">Sample benchmarks</caption></table></div>
+            <p class="mono-note mt-3"><span {...cms.field('text6', 'text', { class: "tag-sample" })}>{cms.text('text6')}</span> <span {...cms.field('text7', 'text')}>{cms.text('text7')}</span></p>
+          </div>
+          <div class="col-span-12 grid gap-6 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
+            <div><p {...cms.field('text8', 'text', { class: "eyebrow" })}>{cms.text('text8')}</p><ul class="check-list mt-3" id="ch-best"></ul></div>
+            <div><p {...cms.field('text9', 'text', { class: "eyebrow" })}>{cms.text('text9')}</p><ul class="mt-3 grid gap-2 text-sm text-muted" id="ch-not"></ul></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight" aria-labelledby="formats-title">
+      <div class="container">
+        <header class="sec-head">
+          <p {...cms.field('text10', 'text', { class: "sec-num" })}>{cms.text('text10')}</p>
+          <h2 id="formats-title" {...cms.field('text11', 'text', { class: "sec-title h-section" })}>{cms.text('text11')}</h2>
+          <p class="sec-note" id="ch-lead"></p>
+        </header>
+        <div class="grid grid-cols-12 gap-4 sm:gap-6" id="ch-formats"></div>
+      </div>
+    </section>
+
+    <section class="section-tight section--alt" aria-labelledby="fc-title">
+      <div class="container">
+        <header class="sec-head">
+          <p {...cms.field('text12', 'text', { class: "sec-num" })}>{cms.text('text12')}</p>
+          <h2 id="fc-title" {...cms.field('text13', 'text', { class: "sec-title h-section" })}>{cms.text('text13')}</h2>
+          <p {...cms.field('text14', 'text', { class: "sec-note" })}>{cms.text('text14')}</p>
+        </header>
+        <div class="grid grid-cols-12 gap-x-6 gap-y-8">
+          <form class="col-span-12 grid gap-5 lg:col-span-4" id="fc-form" novalidate>
+            <div class="field">
+              <label class="label" for="fc-budget"><span {...cms.field('text15', 'text')}>{cms.text('text15')}</span> <span class="opt" id="fc-budget-out"></span></label>
+              <input class="range" id="fc-budget" type="range" min="20000" max="2000000" step="10000" value="200000" />
+            </div>
+            <div class="field">
+              <label for="fc-objective" {...cms.field('text16', 'text', { class: "label" })}>{cms.text('text16')}</label>
+              <select class="select" id="fc-objective"></select>
+            </div>
+            <p class="hint" id="fc-min"></p>
+          </form>
+          <div class="col-span-12 lg:col-span-8">
+            <dl class="kpi-tiles" id="fc-out" aria-live="polite"></dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight" aria-labelledby="pairs-title">
+      <div class="container">
+        <header class="sec-head">
+          <p {...cms.field('text17', 'text', { class: "sec-num" })}>{cms.text('text17')}</p>
+          <h2 id="pairs-title" {...cms.field('text18', 'text', { class: "sec-title h-section" })}>{cms.text('text18')}</h2>
+          <p {...cms.field('text19', 'text', { class: "sec-note" })}>{cms.text('text19')}</p>
+        </header>
+        <div class="grid grid-cols-12 gap-4 sm:gap-6" id="ch-pairs"></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div class="sticky-bar lg:hidden" id="ch-sticky" hidden>
+  <div class="container flex items-center gap-3" id="ch-sticky-in"></div>
+</div>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/plan.js"></script>
+<script is:inline src="/assets/js/channels.js"></script>
+
+</BaseLayout>

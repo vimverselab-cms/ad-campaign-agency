@@ -1,0 +1,49 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link2": {
+    "text": "Channels",
+    "href": "/channels",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "That channel is not on our plan sheet.",
+  "text2": "The link may be old or mistyped. Every channel we plan is listed in the directory.",
+  "link3": {
+    "text": "All channels",
+    "href": "/channels",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Open the planner",
+    "href": "/planner",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "01 — Benchmarks",
+  "text4": "The numbers we plan with.",
+  "text5": "Sample ranges for Bangladesh. Forecasts use the middle half of each range.",
+  "text6": "Sample",
+  "text7": "Real costs move with season, audience size and creative quality.",
+  "text8": "Best for",
+  "text9": "Not ideal for",
+  "text10": "02 — Formats",
+  "text11": "What we need from you.",
+  "text12": "03 — Example forecast",
+  "text13": "What a budget here could buy.",
+  "text14": "Ranges from the same engine as the planner. Not a promise of results.",
+  "text15": "Budget on this channel",
+  "text16": "Objective",
+  "text17": "04 — Pairs well with",
+  "text18": "Channels that work together.",
+  "text19": "Add them here or in the planner, step 03."
+}

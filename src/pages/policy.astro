@@ -1,0 +1,84 @@
+---
+// Migrated from policy.html. Texts, links and images live in content/data/policy.json.
+import data from '../../content/data/policy.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/policy.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"policy"},"styles":["https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700;800;900&family=Red+Hat+Text:wght@400;500;600;700&family=Red+Hat+Mono:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='ad.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#0B1220':'#FFFFFF');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="section-tight" aria-labelledby="page-title">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><span aria-hidden="true">/</span><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <header class="sec-head mt-6 !mb-0">
+        <p {...cms.field('text2', 'text', { class: "sec-num" })}>{cms.text('text2')}</p>
+        <h1 id="page-title" {...cms.field('text3', 'text', { class: "sec-title h-section" })}>{cms.text('text3')}</h1>
+        <p {...cms.field('text4', 'text', { class: "sec-note" })}>{cms.text('text4')}</p>
+      </header>
+    </div>
+  </section>
+
+  <section class="pb-24" aria-label="Policy sections">
+    <div class="container">
+      <div class="grid grid-cols-12 gap-x-8 gap-y-8">
+        <nav class="col-span-12 lg:col-span-3" aria-label="On this page">
+          <div class="toc" id="toc">
+            <a {...cms.field('link2', 'link')}><span class="t-num"><span data-cms-text>{cms.text('link2.text')}</span></span><span {...cms.field('text5', 'text')}>{cms.text('text5')}</span></a>
+            <a {...cms.field('link3', 'link')}><span class="t-num"><span data-cms-text>{cms.text('link3.text')}</span></span><span {...cms.field('text6', 'text')}>{cms.text('text6')}</span></a>
+            <a {...cms.field('link4', 'link')}><span class="t-num"><span data-cms-text>{cms.text('link4.text')}</span></span><span {...cms.field('text7', 'text')}>{cms.text('text7')}</span></a>
+            <a {...cms.field('link5', 'link')}><span class="t-num"><span data-cms-text>{cms.text('link5.text')}</span></span><span {...cms.field('text8', 'text')}>{cms.text('text8')}</span></a>
+          </div>
+        </nav>
+        <div class="col-span-12 lg:col-span-8 lg:col-start-5">
+          <article class="policy-sec" data-policy="privacy">
+            <h2 id="privacy" {...cms.field('text9', 'text', { class: "h-card" })}>{cms.text('text9')}</h2>
+            <p {...cms.field('text10', 'text', { class: "mt-4" })}>{cms.text('text10')}</p>
+            <p {...cms.field('text11', 'text', { class: "mt-3" })}>{cms.text('text11')}</p>
+            <ul class="mt-3">
+              <li {...cms.field('text12', 'text')}>{cms.text('text12')}</li>
+              <li {...cms.field('text13', 'text')}>{cms.text('text13')}</li>
+              <li {...cms.field('text14', 'text')}>{cms.text('text14')}</li>
+            </ul>
+          </article>
+          <article class="policy-sec" data-policy="terms">
+            <h2 id="terms" {...cms.field('text15', 'text', { class: "h-card" })}>{cms.text('text15')}</h2>
+            <p {...cms.field('text16', 'text', { class: "mt-4" })}>{cms.text('text16')}</p>
+            <p {...cms.field('text17', 'text', { class: "mt-3" })}>{cms.text('text17')}</p>
+          </article>
+          <article class="policy-sec" data-policy="forecasts">
+            <h2 id="forecasts" {...cms.field('text18', 'text', { class: "h-card" })}>{cms.text('text18')}</h2>
+            <p {...cms.field('text19', 'text', { class: "mt-4" })}>{cms.text('text19')}</p>
+            <p {...cms.field('text20', 'text', { class: "mt-3" })}>{cms.text('text20')}</p>
+          </article>
+          <article class="policy-sec" data-policy="billing">
+            <h2 id="billing" {...cms.field('text21', 'text', { class: "h-card" })}>{cms.text('text21')}</h2>
+            <p {...cms.field('text22', 'text', { class: "mt-4" })}>{cms.text('text22')}</p>
+            <p {...cms.field('text23', 'text', { class: "mt-3" })}>{cms.text('text23')}</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/plan.js"></script>
+<script is:inline src="/assets/js/policy.js"></script>
+
+</BaseLayout>

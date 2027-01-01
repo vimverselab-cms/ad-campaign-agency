@@ -1,0 +1,36 @@
+{
+  "title": "Sample Campaign Reports & Free Ad Account Audit | Pariplan Media",
+  "description": "See what a weekly paid-media report looks like, with three sample reports for fictional brands, and request a free ad account audit on WhatsApp. No passwords needed.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Sample Campaign Reports & Free Ad Account Audit | Pariplan Media",
+    "description": "See what a weekly paid-media report looks like, with three sample reports for fictional brands, and request a free ad account audit on WhatsApp. No passwords needed.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Sample Campaign Reports & Free Ad Account Audit | Pariplan Media",
+    "description": "See what a weekly paid-media report looks like, with three sample reports for fictional brands, and request a free ad account audit on WhatsApp. No passwords needed."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Sample campaign reports",
+    "description": "Sample weekly reports with fictional brands and data.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Pariplan Media"
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FFFFFF\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

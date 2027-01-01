@@ -1,0 +1,48 @@
+{
+  "title": "Pariplan Media — Paid-Media Planning, Budget Split & KPI Forecasts in Dhaka",
+  "description": "A paid-media planning and buying agency in Dhaka. Compare 12 channels on sample benchmarks, build a campaign plan with a live budget split and forecast range, and send it to a planner on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Pariplan Media — Every taka, on a plan",
+    "description": "A paid-media planning and buying agency in Dhaka. Compare 12 channels on sample benchmarks, build a campaign plan with a live budget split and forecast range, and send it to a planner on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Pariplan Media — Every taka, on a plan",
+    "description": "A paid-media planning and buying agency in Dhaka. Compare 12 channels on sample benchmarks, build a campaign plan with a live budget split and forecast range, and send it to a planner on WhatsApp."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Pariplan Media",
+    "description": "Paid-media planning and buying agency in Dhaka, Bangladesh (sample theme content).",
+    "url": "https://pariplan-media.example/",
+    "email": "plan@pariplan-media.example",
+    "telephone": "+8801712000017",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Level 6, Shapla Tower, 42 Kemal Ataturk Avenue, Banani",
+      "addressLocality": "Dhaka",
+      "postalCode": "1213",
+      "addressCountry": "BD"
+    },
+    "areaServed": "BD",
+    "priceRange": "৳৳",
+    "openingHours": [
+      "Su-Th 10:00-19:00",
+      "Sa 11:00-16:00"
+    ]
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FFFFFF\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

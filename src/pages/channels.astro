@@ -1,0 +1,101 @@
+---
+// Migrated from channels.html. Texts, links and images live in content/data/channels.json.
+import data from '../../content/data/channels.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/channels.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"channels"},"styles":["https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700;800;900&family=Red+Hat+Text:wght@400;500;600;700&family=Red+Hat+Mono:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='ad.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#0B1220':'#FFFFFF');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="section-tight" aria-labelledby="page-title">
+    <div class="grid-lines" aria-hidden="true"><div class="container"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+    <div class="container relative">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><span aria-hidden="true">/</span><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <header class="sec-head mt-6 !mb-0">
+        <p {...cms.field('text2', 'text', { class: "sec-num" })}>{cms.text('text2')}</p>
+        <h1 id="page-title" {...cms.field('text3', 'text', { class: "sec-title h-section" })}>{cms.text('text3')}</h1>
+        <p {...cms.field('text4', 'text', { class: "sec-note" })}>{cms.text('text4')}</p>
+      </header>
+    </div>
+  </section>
+
+  <section class="pb-24" aria-label="Channels">
+    <div class="container">
+      <div class="grid grid-cols-12 gap-x-6 gap-y-6">
+        <aside class="col-span-12 hidden lg:col-span-3 lg:block" aria-label="Filters">
+          <div class="sticky top-[92px] grid gap-6" id="filters-desk"></div>
+        </aside>
+
+        <div class="col-span-12 lg:col-span-9">
+          <div class="flex flex-wrap items-end gap-3 border-t-2 border-ink pt-4">
+            <div class="field min-w-[220px] flex-1">
+              <label for="ch-q" {...cms.field('text5', 'text', { class: "label" })}>{cms.text('text5')}</label>
+              <input class="input" id="ch-q" type="search" placeholder="Try “video”, “leads” or “billboard”" autocomplete="off" />
+            </div>
+            <div class="field w-full sm:w-auto">
+              <label for="ch-sort" {...cms.field('text6', 'text', { class: "label" })}>{cms.text('text6')}</label>
+              <select class="select" id="ch-sort">
+                <option value="recommended">Recommended</option>
+                <option value="cpm">Lowest CPM</option>
+                <option value="min">Lowest minimum budget</option>
+                <option value="az">A–Z</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn-soft lg:hidden" data-open="filter-sheet" aria-controls="filter-sheet" aria-expanded="false"><i data-lucide="sliders-horizontal" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text7', 'text')}>{cms.text('text7')}</span><span class="count-badge is-empty" id="filter-count">0</span></button>
+          </div>
+
+          <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
+            <p class="text-sm font-semibold" id="ch-count" aria-live="polite">12 channels</p>
+            <div class="flex flex-wrap gap-2" id="active-chips"></div>
+          </div>
+
+          <div class="mt-5 grid gap-4" id="ch-list"></div>
+
+          <div class="empty" id="ch-empty" hidden>
+            <span class="empty-ico"><i data-lucide="search-x" class="h-7 w-7" aria-hidden="true"></i></span>
+            <h2 {...cms.field('text8', 'text', { class: "h-card mt-4" })}>{cms.text('text8')}</h2>
+            <p {...cms.field('text9', 'text', { class: "mt-2 max-w-xl text-muted" })}>{cms.text('text9')}</p>
+            <div class="mt-6 flex flex-wrap gap-3"><button type="button" data-reset-filters {...cms.field('text10', 'text', { class: "btn btn-primary" })}>{cms.text('text10')}</button><a {...cms.field('link2', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link2.text')}</span></a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="overlay" id="filter-sheet" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+  <div class="overlay-scrim" data-close="filter-sheet"></div>
+  <div class="sheet">
+    <div class="flex items-center justify-between gap-3">
+      <p id="sheet-title" {...cms.field('text11', 'text', { class: "eyebrow" })}>{cms.text('text11')}</p>
+      <button type="button" class="icon-btn" data-close="filter-sheet" data-autofocus aria-label="Close filters"><i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i></button>
+    </div>
+    <div class="mt-5 grid gap-6" id="filters-sheet"></div>
+    <div class="mt-6 grid grid-cols-2 gap-3">
+      <button type="button" data-reset-filters {...cms.field('text12', 'text', { class: "btn btn-ghost justify-center" })}>{cms.text('text12')}</button>
+      <button type="button" class="btn btn-primary justify-center" data-close="filter-sheet"><span id="sheet-show">Show 12 channels</span></button>
+    </div>
+  </div>
+</div>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/plan.js"></script>
+<script is:inline src="/assets/js/channels.js"></script>
+
+</BaseLayout>

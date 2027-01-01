@@ -1,0 +1,60 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Policies",
+  "text2": "Policies",
+  "text3": "The small print, in plain words.",
+  "text4": "Last updated: 1 January 2027. Sample policy text for this theme; have it reviewed before you go live.",
+  "link2": {
+    "text": "01",
+    "href": "#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text5": "Privacy",
+  "link3": {
+    "text": "02",
+    "href": "#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text6": "Terms",
+  "link4": {
+    "text": "03",
+    "href": "#forecasts",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text7": "Forecasts & benchmarks",
+  "link5": {
+    "text": "04",
+    "href": "#billing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text8": "Billing & media spend",
+  "text9": "01 · Privacy",
+  "text10": "This site does not use accounts, cookies for tracking or a database. Your plan draft, filters, theme choice and the references of requests you sent are stored only in your browser’s local storage on this device. You can clear them at any time with “Start a new plan” or by clearing your browser data.",
+  "text11": "When you press a send button, WhatsApp opens with a prefilled message. Nothing is sent until you send it yourself in WhatsApp. What you send is then handled by our planners to answer your request and is kept for as long as we work together or up to two years.",
+  "text12": "We never ask for ad-account passwords, card numbers or one-time codes.",
+  "text13": "We do not sell or share your details with other advertisers.",
+  "text14": "Ask us on WhatsApp or by email to see or delete what we hold about you.",
+  "text15": "02 · Terms",
+  "text16": "The planner, channel pages and reports on this site are tools for preparing a request. A plan you send is a request for a proposal. It is not an order, a booking or a contract. Work starts only after you approve a written proposal that states the media budget, the fee, the flight and the deliverables.",
+  "text17": "Channel names are generic descriptions. The sample reports show fictional brands and numbers to explain the report format; they are not results for real clients. Photos come from a free stock library and show general media situations.",
+  "text18": "03 · Forecasts & benchmarks",
+  "text19": "Every benchmark on this site (cost per 1,000 impressions, click rate, conversion rate, frequency, minimum budget and lead time) is a sample range for Bangladesh. Forecasts use the middle half of each range and are shown as ranges because real results depend on your offer, creative, audience, season, competition and the platforms’ own auctions.",
+  "text20": "Forecasts are not a promise or a guarantee of reach, clicks, leads, orders, installs or return on ad spend. After the first two weeks of a live campaign we agree targets based on real data.",
+  "text21": "04 · Billing & media spend",
+  "text22": "Media is billed at cost. On most campaigns you fund the ad accounts yourself and keep ownership of them; where we buy on your behalf, media is invoiced at cost with the platforms’ receipts attached. Our fee follows the working model in your proposal: a flat plan fee, or a share of media spend with a monthly minimum per started 4-week month, plus any setup fee and add-ons.",
+  "text23": "VAT at the rate shown in the quote applies to our fees and add-ons, not to media passed through at cost. Platform or government taxes on media are billed as charged. Managed work runs month to month with 30 days’ notice. Fees and rates on this site are samples until confirmed in a written proposal."
+}

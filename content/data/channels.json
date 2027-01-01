@@ -1,0 +1,28 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Channels",
+  "text2": "Channel directory",
+  "text3": "Compare every channel we plan, on the same numbers.",
+  "text4": "CPM = cost per 1,000 impressions. CTR = click rate. All ranges are samples for Bangladesh.",
+  "text5": "Search channels",
+  "text6": "Sort",
+  "text7": "Filters",
+  "text8": "No channel fits all of those filters.",
+  "text9": "Try another objective, allow offline channels, or raise the minimum-budget limit. The planner can also suggest a mix for you.",
+  "text10": "Reset filters",
+  "link2": {
+    "text": "Open the planner",
+    "href": "/planner",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text11": "Filters",
+  "text12": "Reset"
+}

@@ -1,0 +1,53 @@
+{
+  "text": "",
+  "columns": [
+    {
+      "title": "Pages",
+      "links": [
+        {
+          "text": "Home",
+          "href": "/",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Channel",
+          "href": "/channel",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Channels",
+          "href": "/channels",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Planner",
+          "href": "/planner",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Policies",
+          "href": "/policy",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Reports",
+          "href": "/reports",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    }
+  ],
+  "copyright": "© Pariplan Media"
+}

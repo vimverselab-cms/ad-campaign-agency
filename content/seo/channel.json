@@ -1,0 +1,36 @@
+{
+  "title": "Channel — Formats, Sample Benchmarks & Example Forecast | Pariplan Media",
+  "description": "Formats, sample benchmark ranges, minimum budget, lead time and an example forecast for one paid-media channel, with channels that pair well.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Channel — Formats, Sample Benchmarks & Example Forecast | Pariplan Media",
+    "description": "Formats, sample benchmark ranges, minimum budget, lead time and an example forecast for one paid-media channel, with channels that pair well.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Channel — Formats, Sample Benchmarks & Example Forecast | Pariplan Media",
+    "description": "Formats, sample benchmark ranges, minimum budget, lead time and an example forecast for one paid-media channel, with channels that pair well."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Media planning and buying",
+    "provider": {
+      "@type": "ProfessionalService",
+      "name": "Pariplan Media"
+    },
+    "areaServed": "BD"
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FFFFFF\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

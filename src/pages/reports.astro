@@ -1,0 +1,145 @@
+---
+// Migrated from reports.html. Texts, links and images live in content/data/reports.json.
+import data from '../../content/data/reports.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/reports.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"reports"},"styles":["https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700;800;900&family=Red+Hat+Text:wght@400;500;600;700&family=Red+Hat+Mono:wght@400;500;600&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='ad.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#0B1220':'#FFFFFF');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="section-tight" aria-labelledby="page-title">
+    <div class="grid-lines" aria-hidden="true"><div class="container"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+    <div class="container relative">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><span aria-hidden="true">/</span><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <header class="sec-head mt-6 !mb-8">
+        <p {...cms.field('text2', 'text', { class: "sec-num" })}>{cms.text('text2')}</p>
+        <h1 id="page-title" class="sec-title h-section"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span> <span {...cms.field('text4', 'text', { class: "hl" })}>{cms.text('text4')}</span></h1>
+        <p {...cms.field('text5', 'text', { class: "sec-note" })}>{cms.text('text5')}</p>
+      </header>
+      <div class="tabs" role="tablist" aria-label="Sample reports" id="rep-tabs"></div>
+    </div>
+  </section>
+
+  <section class="pb-16" aria-label="Report">
+    <div class="container">
+      <div id="rep-panel" role="tabpanel" tabindex="0"></div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="audit" aria-labelledby="audit-title">
+    <div class="container">
+      <header class="sec-head">
+        <p {...cms.field('text6', 'text', { class: "sec-num" })}>{cms.text('text6')}</p>
+        <h2 id="audit-title" {...cms.field('text7', 'text', { class: "sec-title h-section" })}>{cms.text('text7')}</h2>
+        <p {...cms.field('text8', 'text', { class: "sec-note" })}>{cms.text('text8')}</p>
+      </header>
+      <div class="grid grid-cols-12 gap-x-8 gap-y-10">
+        <form class="col-span-12 grid gap-5 lg:col-span-8" id="audit-form" novalidate>
+          <div class="error-box" id="a-err" hidden tabindex="-1" role="alert"></div>
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div class="field">
+              <label for="a-company" {...cms.field('text9', 'text', { class: "label" })}>{cms.text('text9')}</label>
+              <input class="input" id="a-company" name="company" type="text" autocomplete="organization" maxlength="80" />
+              <p class="err" id="ae-company" hidden></p>
+            </div>
+            <div class="field">
+              <label for="a-name" {...cms.field('text10', 'text', { class: "label" })}>{cms.text('text10')}</label>
+              <input class="input" id="a-name" name="name" type="text" autocomplete="name" maxlength="80" />
+              <p class="err" id="ae-name" hidden></p>
+            </div>
+            <div class="field">
+              <label for="a-phone" {...cms.field('text11', 'text', { class: "label" })}>{cms.text('text11')}</label>
+              <input class="input" id="a-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX" maxlength="16" />
+              <p class="err" id="ae-phone" hidden></p>
+            </div>
+            <div class="field">
+              <label class="label" for="a-email"><span {...cms.field('text12', 'text')}>{cms.text('text12')}</span> <span {...cms.field('text13', 'text', { class: "opt" })}>{cms.text('text13')}</span></label>
+              <input class="input" id="a-email" name="email" type="email" autocomplete="email" maxlength="100" />
+              <p class="err" id="ae-email" hidden></p>
+            </div>
+            <div class="field">
+              <label for="a-spend" {...cms.field('text14', 'text', { class: "label" })}>{cms.text('text14')}</label>
+              <select class="select" id="a-spend" name="spend">
+                <option value="">Choose a range</option>
+                <option value="Under ৳1,00,000">Under ৳1,00,000</option>
+                <option value="৳1,00,000–৳5,00,000">৳1,00,000–৳5,00,000</option>
+                <option value="৳5,00,000–৳20,00,000">৳5,00,000–৳20,00,000</option>
+                <option value="Above ৳20,00,000">Above ৳20,00,000</option>
+              </select>
+              <p class="err" id="ae-spend" hidden></p>
+            </div>
+            <div class="field">
+              <label for="a-problem" {...cms.field('text15', 'text', { class: "label" })}>{cms.text('text15')}</label>
+              <select class="select" id="a-problem" name="problem">
+                <option value="">Choose one</option>
+                <option value="Cost per result is too high">Cost per result is too high</option>
+                <option value="Reach is too low">Reach is too low</option>
+                <option value="Tracking is unclear">Tracking is unclear</option>
+                <option value="No clear reporting">No clear reporting</option>
+                <option value="Something else">Something else</option>
+              </select>
+              <p class="err" id="ae-problem" hidden></p>
+            </div>
+          </div>
+          <fieldset class="grid gap-2">
+            <legend class="label mb-2"><span {...cms.field('text16', 'text')}>{cms.text('text16')}</span> <span {...cms.field('text17', 'text', { class: "opt" })}>{cms.text('text17')}</span></legend>
+            <div class="flex flex-wrap gap-2" id="a-channels"></div>
+          </fieldset>
+          <div class="field">
+            <label class="label" for="a-note"><span {...cms.field('text18', 'text')}>{cms.text('text18')}</span> <span class="opt"><span {...cms.field('text19', 'text')}>{cms.text('text19')}</span> <span id="a-note-count">0/400</span></span></label>
+            <textarea class="textarea" id="a-note" name="note" maxlength="400" placeholder="What changed recently, what you have tried, what a good month looks like."></textarea>
+          </div>
+          <p {...cms.field('text20', 'text', { class: "note-box" })}>{cms.text('text20')}</p>
+          <label class="check"><input type="checkbox" id="a-consent" name="consent" /><span {...cms.field('text21', 'text')}>{cms.text('text21')}</span></label>
+          <p class="err" id="ae-consent" hidden></p>
+          <div><button type="submit" class="btn btn-primary"><i data-lucide="send" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text22', 'text')}>{cms.text('text22')}</span></button></div>
+        </form>
+
+        <div class="col-span-12 lg:col-span-4">
+          <div class="panel" id="a-side">
+            <p {...cms.field('text23', 'text', { class: "eyebrow" })}>{cms.text('text23')}</p>
+            <ul class="check-list mt-4">
+              <li {...cms.field('text24', 'text')}>{cms.text('text24')}</li>
+              <li {...cms.field('text25', 'text')}>{cms.text('text25')}</li>
+              <li {...cms.field('text26', 'text')}>{cms.text('text26')}</li>
+            </ul>
+            <p {...cms.field('text27', 'text', { class: "mono-note mt-6" })}>{cms.text('text27')}</p>
+          </div>
+          <div class="panel mt-6" id="a-success" hidden tabindex="-1" aria-live="polite">
+            <span class="success-mark"><i data-lucide="check" class="h-7 w-7" aria-hidden="true"></i></span>
+            <p class="eyebrow mt-5"><span {...cms.field('text28', 'text')}>{cms.text('text28')}</span> <span id="a-ref">AD-</span></p>
+            <h3 {...cms.field('text29', 'text', { class: "h-card mt-2" })}>{cms.text('text29')}</h3>
+            <p {...cms.field('text30', 'text', { class: "mt-2 text-sm text-muted" })}>{cms.text('text30')}</p>
+            <pre class="msg-preview mt-4" id="a-msg"></pre>
+            <div class="mt-4 flex flex-wrap gap-3">
+              <a id="a-open" {...cms.field('link2', 'link', { class: "btn btn-primary btn-sm" })}><span data-cms-text>{cms.text('link2.text')}</span></a>
+              <button type="button" id="a-copy" {...cms.field('text31', 'text', { class: "btn btn-ghost btn-sm" })}>{cms.text('text31')}</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/plan.js"></script>
+<script is:inline src="/assets/js/reports.js"></script>
+
+</BaseLayout>

@@ -1,0 +1,16 @@
+{
+  "name": "Pariplan Media",
+  "tagline": "Paid media, planned to the taka.",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Pariplan Media",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "plan@pariplan-media.example",
+  "phone": "01712-000017",
+  "address": "Level 6, Shapla Tower, 42 Kemal Ataturk Avenue, Banani, Dhaka 1213",
+  "social": []
+}

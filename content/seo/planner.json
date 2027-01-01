@@ -1,0 +1,42 @@
+{
+  "title": "Campaign Planner — Budget Split, Flight & KPI Forecast | Pariplan Media",
+  "description": "Build a media plan in four steps: brief, budget and flight, channel mix with a live split chart and forecast, then services and a fee estimate. Send it to a planner on WhatsApp. Nothing is booked or charged.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Build a media plan in four steps — Pariplan Media",
+    "description": "Build a media plan in four steps: brief, budget and flight, channel mix with a live split chart and forecast, then services and a fee estimate. Send it to a planner on WhatsApp. Nothing is booked or charged.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Build a media plan in four steps — Pariplan Media",
+    "description": "Build a media plan in four steps: brief, budget and flight, channel mix with a live split chart and forecast, then services and a fee estimate. Send it to a planner on WhatsApp. Nothing is booked or charged."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Campaign media plan",
+    "serviceType": "Paid-media planning",
+    "provider": {
+      "@type": "ProfessionalService",
+      "name": "Pariplan Media"
+    },
+    "areaServed": "BD",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "BDT",
+      "description": "Sample fees: flat plan fee or a share of media spend with a monthly minimum."
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FFFFFF\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}
