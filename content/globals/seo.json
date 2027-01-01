@@ -1,6 +1,6 @@
 {
   "siteName": "Pariplan Media",
-  "titleTemplate": "%s · Pariplan Media",
+  "titleTemplate": "%s",
   "defaultImage": "/og-default.png",
   "defaultImageAlt": "Pariplan Media",
   "locale": "en_US",
